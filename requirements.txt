@@ -1,0 +1,6 @@
+streamlit
+pandas 
+matpltlib
+numpy
+scikit-learn
+pickle-mixin
