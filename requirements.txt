@@ -1,6 +1,6 @@
 streamlit
 pandas 
-matpltlib
+matplotlib
 numpy
 scikit-learn
 pickle-mixin
